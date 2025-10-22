@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+	
+		<h1 class="page-title m-auto">{{title}}</h1>
+        <!-- <div class="card-head main-card-head">{{ title }}</div> -->
+    	<form action="" method="post" class=' m-auto calculator-form'>
+    		{% block calculator_content %}{% endblock %}
+    	</form>
+
+{% endblock %}
